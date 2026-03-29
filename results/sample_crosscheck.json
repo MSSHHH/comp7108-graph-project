@@ -1,0 +1,72 @@
+{
+  "sample_count_from_neo4j": 5,
+  "sample_count_matched_in_raw_csv": 5,
+  "all_matched": true,
+  "samples": [
+    {
+      "nameOrig": "C328385108",
+      "nameDest": "M188426516",
+      "step": "257",
+      "type": "PAYMENT",
+      "amount": "9336.26",
+      "oldbalanceOrg": "0.0",
+      "newbalanceOrig": "0.0",
+      "oldbalanceDest": "0.0",
+      "newbalanceDest": "0.0",
+      "isFraud": "0",
+      "isFlaggedFraud": "0"
+    },
+    {
+      "nameOrig": "C669138329",
+      "nameDest": "M24892702",
+      "step": "409",
+      "type": "PAYMENT",
+      "amount": "6350.98",
+      "oldbalanceOrg": "60933.41",
+      "newbalanceOrig": "54582.43",
+      "oldbalanceDest": "0.0",
+      "newbalanceDest": "0.0",
+      "isFraud": "0",
+      "isFlaggedFraud": "0"
+    },
+    {
+      "nameOrig": "C370432588",
+      "nameDest": "C1132874240",
+      "step": "307",
+      "type": "CASH_OUT",
+      "amount": "55143.97",
+      "oldbalanceOrg": "21681.0",
+      "newbalanceOrig": "0.0",
+      "oldbalanceDest": "163243.71",
+      "newbalanceDest": "218387.67",
+      "isFraud": "0",
+      "isFlaggedFraud": "0"
+    },
+    {
+      "nameOrig": "C1757080785",
+      "nameDest": "C679305777",
+      "step": "373",
+      "type": "CASH_OUT",
+      "amount": "144367.48",
+      "oldbalanceOrg": "27.0",
+      "newbalanceOrig": "0.0",
+      "oldbalanceDest": "179530.07",
+      "newbalanceDest": "323897.55",
+      "isFraud": "0",
+      "isFlaggedFraud": "0"
+    },
+    {
+      "nameOrig": "C1892673075",
+      "nameDest": "M1930534069",
+      "step": "283",
+      "type": "PAYMENT",
+      "amount": "2747.92",
+      "oldbalanceOrg": "0.0",
+      "newbalanceOrig": "0.0",
+      "oldbalanceDest": "0.0",
+      "newbalanceDest": "0.0",
+      "isFraud": "0",
+      "isFlaggedFraud": "0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+=== verification started at Sun Mar 29 12:00:18 CST 2026 ===
+account_count
+9073900
+txn_count
+6362620
+account_type, count
+"customer", 6923499
+"merchant", 2150401
+transaction_type, count
+"CASH_IN", 1399284
+"CASH_OUT", 2237500
+"DEBIT", 41432
+"PAYMENT", 2151495
+"TRANSFER", 532909
+fraud_transaction_type, count
+"CASH_OUT", 4116
+"TRANSFER", 4097
+flagged_transaction_type, count
+"TRANSFER", 16
+nameOrig, nameDest, step, type, amount, oldbalanceOrg, newbalanceOrig, oldbalanceDest, newbalanceDest, isFraud, isFlaggedFraud
+"C328385108", "M188426516", 257, "PAYMENT", 9336.26, 0.0, 0.0, 0.0, 0.0, 0, 0
+"C669138329", "M24892702", 409, "PAYMENT", 6350.98, 60933.41, 54582.43, 0.0, 0.0, 0, 0
+"C370432588", "C1132874240", 307, "CASH_OUT", 55143.97, 21681.0, 0.0, 163243.71, 218387.67, 0, 0
+"C1757080785", "C679305777", 373, "CASH_OUT", 144367.48, 27.0, 0.0, 179530.07, 323897.55, 0, 0
+"C1892673075", "M1930534069", 283, "PAYMENT", 2747.92, 0.0, 0.0, 0.0, 0.0, 0, 0
+=== verification finished at Sun Mar 29 12:00:28 CST 2026 ===
