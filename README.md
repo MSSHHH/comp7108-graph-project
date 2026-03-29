@@ -84,32 +84,67 @@ Task A 主要完成的是整个项目的基础建设，也就是后面所有任�
 - 图算法
 - 时间分析
 
-## 4. 本地 Neo4j 连接信息
+## 4. 组员在自己电脑上应该怎么配置 Neo4j
 
-如果需要继续用本机数据库，请使用下面的信息：
+因为后续组员使用的不是同一台电脑，所以不要直接照搬我本机的 `localhost` 密码或 Java 环境。  
+更合适的做法是：每个组员在自己的电脑上按下面步骤配置一个本地 Neo4j 环境，然后再继续做 Task B、C、D、E。
+
+### 4.1 基本配置步骤
+
+1. 安装 `Neo4j Community Edition`
+2. 安装或确认本机有 `Java 21`
+3. 启动 Neo4j
+4. 第一次登录时，设置你自己的 `neo4j` 密码
+5. 用 Browser 或 `cypher-shell` 确认能够连接数据库
+
+通常情况下，Neo4j 默认地址是：
 
 - Browser URL: `http://localhost:7474`
 - Bolt URL: `bolt://localhost:7687`
-- Username: `neo4j`
-- Password: `neo4j-taska-2026`
 
-### 4.1 一个重要环境注意事项
+但用户名和密码应该由每个组员自己在本机初始化时设置，不要默认使用别人的本地密码。
 
-当前机器上默认可能会捡到旧版 Java 8，导致 `cypher-shell` 报错。  
-如果命令行连接 Neo4j，请先执行：
+### 4.2 推荐的本机检查方式
+
+如果安装成功，下面三个命令通常应该可用：
+
+- `neo4j`
+- `neo4j-admin`
+- `cypher-shell`
+
+如果这些命令不可用，需要先把 Neo4j 安装好，或者把 Neo4j 的 `bin` 路径加到系统环境变量里。
+
+### 4.3 Java 配置注意事项
+
+Neo4j 新版本通常需要 `Java 21`。  
+如果命令行运行 `cypher-shell` 或 `neo4j` 时出现 Java 版本报错，需要先把终端切到 Java 21。
+
+在 macOS 上可以这样做：
 
 ```bash
 export JAVA_HOME="$(/usr/libexec/java_home -v 21)"
 export PATH="$JAVA_HOME/bin:$PATH"
 ```
 
-如果 `brew services start neo4j` 状态不稳定，可以直接用前台方式启动：
+如果是 Windows 或 Linux，就需要按各自系统的方式把 `JAVA_HOME` 指到 Java 21。
+
+### 4.4 启动方式
+
+如果 Neo4j 后台服务正常，可以直接用后台方式启动。  
+如果后台服务不稳定，也可以直接前台启动，方便看日志和排错：
 
 ```bash
-export JAVA_HOME="$(/usr/libexec/java_home -v 21)"
-export PATH="$JAVA_HOME/bin:$PATH"
 neo4j console --verbose
 ```
+
+### 4.5 组员拿到资源后该怎么做
+
+组员不需要重新设计 Task A 的 schema，但如果要在自己的电脑上继续做后续任务，建议：
+
+1. 先装好 Neo4j 和 Java 21
+2. 先跑 `cypher-shell --version` 确认命令可用
+3. 再根据 `scripts/` 里的脚本，在自己的机器上重建数据库，或者由负责数据库的同学统一提供可访问环境
+4. 数据库能连通后，再开始写 Task B、C、D、E
 
 ## 5. Task A 这次实际跑出来的结果
 
