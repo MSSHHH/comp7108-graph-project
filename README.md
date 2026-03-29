@@ -137,6 +137,15 @@ export PATH="$JAVA_HOME/bin:$PATH"
 neo4j console --verbose
 ```
 
+如果你的环境不是直接用 `neo4j start` / `neo4j stop` 来管理服务，也可以在运行导入脚本前先设置：
+
+```bash
+export NEO4J_START_CMD="你的启动命令"
+export NEO4J_STOP_CMD="你的停止命令"
+```
+
+导入脚本在启动数据库后，会自动等待数据库 ready 再返回，所以后面再跑验证脚本会更稳。
+
 ### 4.5 组员拿到资源后该怎么做
 
 组员不需要重新设计 Task A 的 schema，但如果要在自己的电脑上继续做后续任务，建议：
@@ -144,7 +153,16 @@ neo4j console --verbose
 1. 先装好 Neo4j 和 Java 21
 2. 先跑 `cypher-shell --version` 确认命令可用
 3. 再根据 `scripts/` 里的脚本，在自己的机器上重建数据库，或者由负责数据库的同学统一提供可访问环境
-4. 数据库能连通后，再开始写 Task B、C、D、E
+4. 跑验证脚本前，先显式设置自己的 Neo4j 密码
+5. 数据库能连通后，再开始写 Task B、C、D、E
+
+验证脚本不再内置默认密码。  
+组员需要在自己的电脑上显式提供密码，例如：
+
+```bash
+export NEO4J_PASSWORD="你自己设置的本地密码"
+bash scripts/run_verification.sh results
+```
 
 ## 5. Task A 这次实际跑出来的结果
 
